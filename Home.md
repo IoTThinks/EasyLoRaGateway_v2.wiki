@@ -1,12 +1,13 @@
 # Easy LoRa Gateway v2 (EG-Open)
 This project is sponsored by IoTThinks.com.
-The hardware is from http://iotthinks.com/easy-lora-gateway
+* The hardware is from http://iotthinks.com/easy-lora-gateway
+* Facebook group - IoTThinks: https://www.facebook.com/groups/iotthinks/
 
 ### EASY LORA
 Welcome to the Easy Lora Gateway wiki! We are LoRa hobbyists. We hope you and us could learn something from this project.
-* Facebook group - IoTThinks: https://www.facebook.com/groups/iotthinks/
+* Easy LoRa gateway wiki: https://github.com/IoTThinks/EasyLoRaGateway_v2/wiki
 * Easy LoRa Drive (For file documentations / manuals): https://tinyurl.com/EasyLoRa-Drive
-* Old Easy LoRa Wiki: https://github.com/IoTThinks/EasyLoraGateway/wiki
+* Old (legacy) Easy LoRa project: https://github.com/IoTThinks/EasyLoraGatewa
 
 ### 1. Goals
 We would like to build a very SIMPLE and EASY LoRa infrastructure for small-scale testing and development. The project comprises of two main components only:
