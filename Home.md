@@ -1,5 +1,6 @@
-# Easy LoRa Gateway v2
-This project is sponsored by IoTThinks.com at http://iotthinks.com/easy-lora-gateway
+# Easy LoRa Gateway v2 (EG-Open)
+This project is sponsored by IoTThinks.com.
+The hardware is from http://iotthinks.com/easy-lora-gateway
 
 ### EASY LORA
 Welcome to the Easy Lora Gateway wiki! We are LoRa hobbyists. We hope you and us could learn something from this project.
