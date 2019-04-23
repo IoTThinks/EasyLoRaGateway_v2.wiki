@@ -1,4 +1,5 @@
-# Easy LoRa Gateway_v2
+# Easy LoRa Gateway v2
+This project is sponsored by IoTThinks.com at http://iotthinks.com/easy-lora-gateway
 
 ### EASY LORA
 Welcome to the Easy Lora Gateway wiki! We are LoRa hobbyists. We hope you and us could learn something from this project.
