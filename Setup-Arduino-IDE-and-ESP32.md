@@ -1,17 +1,4 @@
-## 1. Install USB UART driver
-Go to https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers
-* Download the driver based on your operating system. My operating system is Windows 7 (64-bit).
-![uart-driver](https://user-images.githubusercontent.com/29994971/40474206-a0879bda-5f68-11e8-91af-fbbc86f7d433.png)
-
-* Unzip the file and run CP210x..._v64.exe (if your Windows is 64 bit). Run CP210x...v32.exe (if your Windows is 32 bit).
-Don't know what is 64 bit? Then use the 64 bit version. 
-![uart-driver-2](https://user-images.githubusercontent.com/29994971/40474591-a51463f8-5f69-11e8-9312-e5aa3a55b01e.png)
-
-* After finishing installing the driver, put in your UART USB to your USB port of your laptop, check the Computer management > Device Manager > Ports, you should see "Silicon Labs CP210x USB to UART Bridge". Your COM number may be different. So remmember your COM number for later section.
-![uart-driver-3](https://user-images.githubusercontent.com/29994971/40474592-a6693f6c-5f69-11e8-86ca-b942445c30c1.png)
-Done.
-
-## 2. Install Arduino IDE
+## 1. Install Arduino IDE
 * Go to https://www.arduino.cc and download the latest Arduino IDE. Click "Just download" to get the installation file.
 ![ide1](https://user-images.githubusercontent.com/29994971/40475647-4885dcd6-5f6c-11e8-8c3c-ed1637936b00.png)
 
@@ -23,7 +10,7 @@ Ok, click Install to install COM driver for Arduino IDE. Total is 4-5 times for 
 
 Done.
 
-## 3. Install library for ESP32
+## 2. Install library for ESP32
 We need to install ESP32 library for Easy LoRa gateway as it uses ESP32 as the core processor.
 ESP32 controlls GPIO, WiFi, BLE and even SPI for LoRa.
 We can use git to download the ESP32 library. However, let do it the simplest way.
@@ -53,7 +40,7 @@ We can use git to download the ESP32 library. However, let do it the simplest wa
 
 Done.
 
-## 4. Troubleshooting:
+## 3. Troubleshooting:
 * IF you have some warnings about "Invalid library found ... BLE or AzureIoT", the clone in step 3 doesn't get all sourcecode about BLT or AzueIoT. You can simply ignore them if you're not using BLE or AzueIoT. OR you can instead [here](https://git-scm.com/download/win) and get all the source code as bellow INSTEAD of Step 3.
 `git clone --recursive -j8 https://github.com/espressif/arduino-esp32.git`
 ![git-esp32](https://user-images.githubusercontent.com/29994971/41085518-79814f64-6a61-11e8-884c-a5c5d5473766.jpg)
