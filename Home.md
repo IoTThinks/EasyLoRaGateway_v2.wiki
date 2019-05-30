@@ -3,6 +3,8 @@ This project is sponsored by IoTThinks.com.
 * The hardware is from http://iotthinks.com/easy-lora-gateway
 * Facebook group - IoTThinks: https://www.facebook.com/groups/iotthinks/
 
+![easy lora gw 3](https://user-images.githubusercontent.com/29994971/50210456-c4a44600-03a8-11e9-9652-def4faf8427f.jpg)
+
 ### EASY LORA
 Welcome to the Easy Lora Gateway wiki! We are LoRa hobbyists. We hope you and us could learn something from this project.
 * Easy LoRa gateway v2's wiki: You are HERE!
