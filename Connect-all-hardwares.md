@@ -1,3 +1,4 @@
+## 1. Connect every parts together
 Put in every parts as in the following picture.
 * Put in 5v power adapter
 * Put in RJ45 ethernet cable. When the gateway obtains an IP, it will sound 3 beeps.
