@@ -6,7 +6,7 @@ This project is sponsored by IoTThinks.com.
 ### EASY LORA
 Welcome to the Easy Lora Gateway wiki! We are LoRa hobbyists. We hope you and us could learn something from this project.
 * Easy LoRa gateway v2's wiki: https://github.com/IoTThinks/EasyLoRaGateway_v2/wiki
-* Old (legacy) Easy LoRa project: https://github.com/IoTThinks/EasyLoraGatewa
+* Old (legacy) Easy LoRa project: https://github.com/IoTThinks/EasyLoraGateway
 
 ### 1. Goals
 We would like to build a very SIMPLE and EASY LoRa infrastructure for small-scale testing and development. The project comprises of two main components only:
